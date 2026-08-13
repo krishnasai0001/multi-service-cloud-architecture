@@ -1,10 +1,5 @@
 # Multi-Stage Docker — Containerized Cloud Platform
 
-[![Docker](https://shields.io)](https://docker.com)
-[![Flask](https://shields.io)](https://palletsprojects.com)
-[![Redis](https://shields.io)](https://redis.io)
-[![NGINX](https://shields.io)](https://nginx.com)
-
 A production-ready, highly optimized multi-service cloud architecture designed to demonstrate advanced containerization strategies, microservice patterns, and cloud-native practices.
 
 This project shifts away from monolithic design paradigms to showcase how real-world enterprise applications are segregated, secured, networked, and built using efficient Multi-Stage Docker builds.
