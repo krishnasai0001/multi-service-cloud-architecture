@@ -1,0 +1,17 @@
+services:
+
+  api:
+    build: ./api
+    container_name: devops-cloud-api
+    ports:
+      - "5000:5000"
+
+  worker:
+    build: ./worker
+    container_name: devops-cloud-worker
+    depends_on:
+      - redis
+
+  redis:
+    image: redis:7
+    container_name: devops-redis
